@@ -1,5 +1,5 @@
 ID,wfstate,record_type,contract_type,contract_start_date,contract_end_date,contract_term_in_months,addendum_effective_date,new_sub_category
-54233,Approved,Amendment,BSA,Jun 01 2022,May 31 2024,24,Aug 19 2025,null
+54233,Draft,Amendment,BSA,Jun 01 2022,May 31 2024,24,Aug 19 2025,null
 54208,Draft,Amendment,BSA,Jul 01 2022,Jun 30 2024,24,Aug 13 2025,null
 54207,Pending Approval,Amendment,BSA,Jan 01 2024,Dec 31 2025,24,Aug 13 2025,null
 54206,Pending Approval,Amendment,BSA,Aug 01 2016,Jul 31 2018,24,Aug 13 2025,null
